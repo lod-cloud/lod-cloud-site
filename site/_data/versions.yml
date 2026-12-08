@@ -11,6 +11,14 @@
 #   colored   png / pdf / svg file names of the coloured diagram (optional)
 #   graph     JSON file with the data the diagram was drawn from (optional)
 
+- date: "2026-12-01"
+  release: clouds-2026-12-01
+  datasets: 1373
+  colored:
+    webp: lod-cloud.webp
+    svg: lod-cloud.svg
+  graph: lod-data.json
+
 - date: "2026-11-23"
   release: clouds-2026-11-23
   datasets: 1368
