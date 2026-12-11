@@ -23,7 +23,6 @@ Both are explained, with what the checks mean and what happens to datasets whose
 | `cloud-settings/` | Settings for the diagram of each domain |
 | `.github/workflows/` | Validate, Site (build and publish), Links, Clouds, Submissions |
 | `.github/ISSUE_TEMPLATE/` | The add and update forms |
-| `src/`, `pom.xml`, `Dockerfile` | The old Java application, kept until it is removed (#105); not used any more |
 
 ## Working on it locally
 
