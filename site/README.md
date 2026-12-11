@@ -1,6 +1,6 @@
 # LOD Cloud site
 
-A [Jekyll](https://jekyllrb.com/) site generated from the dataset files in `../data/datasets`. It replaces the Java application in `src/` (see #105 for the move; "Publishing" below).
+A [Jekyll](https://jekyllrb.com/) site generated from the dataset files in `../data/datasets`. It replaced a Java application (#105); see "Publishing" below.
 
 ## Build
 
@@ -63,10 +63,8 @@ To draw locally: `python3 scripts/generate_clouds.py --binary path/to/lod-cloud-
 (needs `rsvg-convert` and ImageMagick; `lod-data.json` comes from `scripts/export_site_data.py`).
 
 Releases keep the repository small (#98). They are served as downloads (`Content-Disposition: attachment`),
-so the history table links to them but the page cannot show them; the current diagram on the home page has to
-be served from Pages (to do at cutover, #105). The 45 sets from the old site are uploaded to releases once, by
-a local script that is not part of the repository; entries in `versions.yml` without `release:` still link to
-`versions/` on `cloud_base`.
+so the history table links to them but a page cannot show them; the site build therefore copies the current
+set into `/clouds/`. Every diagram back to 2007 is a release.
 
 ### The interactive diagram
 
@@ -99,7 +97,8 @@ The Java application served these routes. Static hosting cannot do everything th
 | `/datasets` | `/datasets/` |
 | `/edit-dataset/<id>` | Redirects to the dataset's file on GitHub (edit page). |
 | `/add-dataset` | Redirects to `submit_url` (#92). |
-| `/clouds/...`, `/versions/...` | Diagram files; produced by #97 and #98. |
+| `/clouds/...` | Same path, the current diagram. |
+| `/versions/<dir>/` | Redirects to the release of that diagram. The individual files under it are **removed**; download them from the release. |
 | `/privacy.html`, `/ipfs-how-to.html` | Unchanged. |
 | `PUT`, `POST`, `DELETE /api/<id>` | **Removed.** Datasets change by pull request. |
 | `/extract/history` | **Removed.** It was the in-memory edit log; git history replaces it. |

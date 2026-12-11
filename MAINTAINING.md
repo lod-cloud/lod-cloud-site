@@ -39,6 +39,6 @@ lod-cloud.net is served from GitHub Pages (`https://lod-cloud.github.io/lod-clou
 - **A dataset page returns 404 for an identifier with a `:`:** these pages are at an encoded path (`/dataset/ISSN%253A0080-3626/`); `404.html` redirects the plain spelling. See `site/README.md`.
 - **A submission is not turned into a pull request:** read the Submissions run; the issue gets a comment when the form is invalid, and none when the workflow itself failed (for example an expired App key).
 
-## Retiring the old application
+## The old application
 
-The Java application (`src/`, `pom.xml`, `Dockerfile`, `for-mongo.py`, `src/main/webapp/versions/`) and its container are not used since the move on 2026-11-24. The final `lod-data.json` it served is the starting point of `data/datasets/`. They can be deleted from the repository (history keeps them) and the container removed from the server once rollback is no longer wanted.
+Until 2026-11-24 the site was a Java application. Its source and the diagram files it served (`src/`, `pom.xml`, `Dockerfile`) have been removed; the last commit that has them is `16539e85`. Its diagrams are in the [releases](https://github.com/lod-cloud/lod-cloud-site/releases), and its final data is the starting point of `data/datasets/`.
