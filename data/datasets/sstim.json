@@ -1,0 +1,80 @@
+{
+  "identifier": "sstim",
+  "title": "Sensory Stimulation Ontology (SSTIM)",
+  "description": {
+    "en": "An open OWL and SKOS vocabulary for describing sensory stimulation: stimulation techniques, stimuli and their parameters, delivery media and body placements, exposure and safety boundaries, session records, and evidence assessments. 182 classes, 372 properties and 645 concepts across 18 modules and four conformance profiles, with SHACL shapes, a VoID description, labels in English, Italian, Portuguese and Spanish, and frozen releases archived with DOIs. Published by the W3C Sensory Stimulation Vocabulary Community Group; Community Group work is not a W3C Recommendation."
+  },
+  "domain": "life_sciences",
+  "website": "https://w3id.org/sstim",
+  "contact_point": {
+    "name": "Renato Fabbri",
+    "email": "public-sstim@w3.org"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "triples": 14547,
+  "namespace": "https://w3id.org/sstim",
+  "doi": "10.5281/zenodo.21286974",
+  "keywords": [
+    "ontology",
+    "vocabulary",
+    "sensory stimulation",
+    "neuroscience",
+    "neuromodulation",
+    "health",
+    "OWL",
+    "SKOS",
+    "SHACL"
+  ],
+  "links": [
+    {
+      "target": "bioportal-bfo",
+      "value": 4
+    },
+    {
+      "target": "bioportal-iao",
+      "value": 125
+    },
+    {
+      "target": "bioportal-obi",
+      "value": 4
+    },
+    {
+      "target": "bioportal-snomedct",
+      "value": 2
+    },
+    {
+      "target": "bioportal-uberon",
+      "value": 16
+    },
+    {
+      "target": "wikidata",
+      "value": 60
+    }
+  ],
+  "full_download": [
+    {
+      "title": "Latest release, Turtle (RDF/XML and JSON-LD by content negotiation)",
+      "download_url": "https://w3id.org/sstim"
+    }
+  ],
+  "other_download": [
+    {
+      "title": "Reference documentation",
+      "access_url": "https://w3c-cg.github.io/sstim/ontology/docs/"
+    },
+    {
+      "title": "Every release, archived on Zenodo",
+      "access_url": "https://doi.org/10.5281/zenodo.21286974"
+    }
+  ],
+  "example": [
+    {
+      "title": "Sensory Stimulation (class)",
+      "access_url": "https://w3id.org/sstim#SensoryStimulation"
+    },
+    {
+      "title": "Transcranial Direct Current Stimulation (concept)",
+      "access_url": "https://w3id.org/sstim/vocab#techTDCS"
+    }
+  ]
+}
