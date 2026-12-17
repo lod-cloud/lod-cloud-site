@@ -6,7 +6,7 @@
   },
   "domain": "user_generated",
   "website": "https://www.wikidata.org/",
-  "license": "http://www.opendefinition.org/licenses/cc-zero",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "namespace": "http://www.wikidata.org/entity/",
   "triples": 12500000000,
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Wikidata-logo-en.svg",
