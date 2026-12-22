@@ -28,6 +28,7 @@ import argparse
 import csv
 import glob
 import json
+import re
 import sys
 import urllib.parse
 from collections import defaultdict
@@ -61,6 +62,10 @@ def normalise(url):
     """(host without www, path without trailing slash, query), ignoring scheme and fragment."""
     p = urllib.parse.urlsplit(url.strip())
     return (p.netloc.lower().removeprefix("www."), p.path.rstrip("/"), p.query)
+
+
+# Labels that say what the service is, not whose it is ("SPARQL query service")
+GENERIC_LABEL = re.compile(r"^(wdqs\s+)?(sparql\s+)?(query\s+)?(service|endpoint|interface)(\s+url)?$", re.I)
 
 
 def is_endpoint(url):
@@ -116,10 +121,15 @@ def candidates(result, known_endpoints, known_hosts):
                 item["licenses"].add(lic)
         endpoint_url = sorted({r["endpoint"]["value"].strip() for r in rows})[0]
         first = sorted(items)[0]
+        label = items[first]["label"]
+        if GENERIC_LABEL.match(label.strip()):
+            # name it by the site, so that the row says whose service it is
+            sites = sorted(items[first]["websites"]) or [endpoint_url]
+            label = "%s (%s)" % (normalise(sites[0])[0], label.strip())
         out.append({
             "status": "host_known" if key[0] in known_hosts else "new_host",
             "endpoint": endpoint_url,
-            "label": items[first]["label"],
+            "label": label,
             "description": items[first]["description"],
             "website": " ".join(sorted(items[first]["websites"])),
             "license": "; ".join(sorted(items[first]["licenses"])),

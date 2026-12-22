@@ -69,6 +69,14 @@ class TestCandidates(unittest.TestCase):
     def test_unlabelled_item_has_no_label(self):
         self.assertEqual(self.run_rows([row("Q9", "https://new.org/sparql")])[0]["label"], "")
 
+    def test_generic_label_is_named_by_its_site(self):
+        c = self.run_rows([row("Q1", "https://new.org/sparql", "SPARQL query service", "https://www.lingualibre.org/"),
+                           row("Q2", "https://other.org/q", "Query Service"),
+                           row("Q3", "https://real.org/sparql", "Real Name")])
+        self.assertEqual({x["endpoint"]: x["label"] for x in c},
+                         {"https://new.org/sparql": "lingualibre.org (SPARQL query service)",
+                          "https://other.org/q": "other.org (Query Service)", "https://real.org/sparql": "Real Name"})
+
     def test_ontology_terms_are_not_endpoints(self):
         self.assertEqual(self.run_rows([row("Q1", "http://wikiba.se/ontology#label")]), [])
 
