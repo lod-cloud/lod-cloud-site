@@ -1,0 +1,80 @@
+{
+  "identifier": "graphlist",
+  "title": "Graphlist: curated best-of lists",
+  "description": {
+    "en": "Curated best-of lists of companies, books, apps, films, TV series and video games, with 5 to 12 picks each, listed A–Z and never ranked. Every pick has a one-sentence reason and at least one cited source, and is linked to its Wikidata item. Described with Schema.org, PROV-O and SKOS, with its own vocabulary and SHACL shapes. Every page resolves to Turtle and JSON-LD by content negotiation; full dumps and a SPARQL endpoint are available."
+  },
+  "domain": "cross_domain",
+  "website": "https://graphlist.net/dataset",
+  "contact_point": {
+    "name": "Graphlist",
+    "email": "hello@graphlist.net"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "triples": 142245,
+  "namespace": "https://graphlist.net/",
+  "doi": "10.5281/zenodo.25668465",
+  "keywords": [
+    "curated lists",
+    "best-of lists",
+    "recommendations",
+    "companies",
+    "books",
+    "apps",
+    "films",
+    "tv series",
+    "video games",
+    "schema.org",
+    "wikidata"
+  ],
+  "links": [
+    {
+      "target": "wikidata",
+      "value": 2453
+    }
+  ],
+  "full_download": [
+    {
+      "title": "Turtle dump",
+      "download_url": "https://graphlist.net/data/dump.ttl"
+    },
+    {
+      "title": "JSON-LD dump",
+      "download_url": "https://graphlist.net/data/dump.jsonld"
+    }
+  ],
+  "other_download": [
+    {
+      "title": "Graphlist vocabulary (Turtle)",
+      "access_url": "https://graphlist.net/ontology.ttl"
+    },
+    {
+      "title": "VoID and DCAT description",
+      "access_url": "https://graphlist.net/dataset.ttl"
+    },
+    {
+      "title": "As tables (CSV)",
+      "access_url": "https://huggingface.co/datasets/graphlist/graphlist"
+    }
+  ],
+  "example": [
+    {
+      "title": "A list: The best War Films",
+      "access_url": "https://graphlist.net/films/war"
+    },
+    {
+      "title": "A pick: Casablanca",
+      "access_url": "https://graphlist.net/film/casablanca"
+    },
+    {
+      "title": "A list: The best AI Companies",
+      "access_url": "https://graphlist.net/companies/ai"
+    }
+  ],
+  "sparql": [
+    {
+      "title": "Graphlist SPARQL 1.1 endpoint",
+      "access_url": "https://graphlist.net/sparql"
+    }
+  ]
+}
